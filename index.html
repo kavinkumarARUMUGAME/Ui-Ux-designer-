@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavin — UI/UX Designer & Creative Freelancer</title>
+  <meta name="description"
+    content="Premium UI/UX Designer & Creative Freelancer specializing in poster design, pitch decks, brochures, flex banners and mobile app UI. Based in India." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-f"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="pre-logo">Kavin.</div>
+    <div class="pre-bar">
+      <div class="pre-fill"></div>
+    </div>
+  </div>
+
+  <!-- Particles -->
+  <canvas id="particles"></canvas>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/918220660081" target="_blank" class="wa-float" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <span class="mobile-nav-close" id="closeNav"><i class="fas fa-times"></i></span>
+    <a href="#about" onclick="closeMobileNav()">About</a>
+    <a href="#services" onclick="closeMobileNav()">Services</a>
+    <a href="#portfolio" onclick="closeMobileNav()">Portfolio</a>
+    <a href="#clients" onclick="closeMobileNav()">Clients</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">Kavin.</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="https://wa.me/918220660081" target="_blank" class="btn btn-p">
+          <i class="fab fa-whatsapp"></i> Hire Me
+        </a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grad"></div>
+    <div class="hero-grid-bg"></div>
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for Freelance Projects
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm
+            <span class="hl">Kavin</span>
+            Creative Designer
+          </h1>
+          <div class="typed-row">
+            <span>I design</span>
+            <span id="typed-text">Stunning UI/UX</span>
+          </div>
+          <p class="hero-desc">
+            A passionate UI/UX Designer &amp; Creative Freelancer who transforms ideas into
+            visually stunning experiences. From brand posters to mobile app interfaces —
+            I craft designs that captivate &amp; convert.
+          </p>
+          <div class="hero-btns">
+            <a href="#portfolio" class="btn btn-p">View My Work <i class="fas fa-arrow-right"></i></a>
+            <a href="https://wa.me/918220660081" target="_blank" class="btn btn-wa">
+              <i class="fab fa-whatsapp"></i> WhatsApp Me
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hs-num" data-count="50">0+</div>
+              <div class="hs-label">Projects Done</div>
+            </div>
+            <div>
+              <div class="hs-num" data-count="7">0+</div>
+              <div class="hs-label">Happy Clients</div>
+            </div>
+            <div>
+              <div class="hs-num" data-count="3">0+</div>
+              <div class="hs-label">Years Exp.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual -->
+        <div class="hero-visual rev-r">
+          <div class="avatar-wrap">
+            <div class="ring"></div>
+            <div class="ring ring2"></div>
+            <div class="avatar-circle">
+              <span class="avatar-initials">K</span>
+            </div>
+            <!-- Floating cards -->
+            <div class="float-card">
+              <div class="fc-icon" style="background:rgba(124,58,237,.15);color:#a855f7">
+                <i class="fas fa-palette"></i>
+              </div>
+              <div>
+                <div style="color:#f1f5f9;font-size:.78rem">UI/UX Design</div>
+                <div style="color:#475569;font-size:.68rem">Mobile Apps</div>
+              </div>
+            </div>
+            <div class="float-card">
+              <div class="fc-icon" style="background:rgba(6,182,212,.15);color:#22d3ee">
+                <i class="fas fa-star"></i>
+              </div>
+              <div>
+                <div style="color:#f1f5f9;font-size:.78rem">Premium Clients</div>
+                <div style="color:#475569;font-size:.68rem">4 Premium + 3 Regular</div>
+              </div>
+            </div>
+            <div class="float-card">
+              <div class="fc-icon" style="background:rgba(245,158,11,.15);color:#f59e0b">
+                <i class="fas fa-award"></i>
+              </div>
+              <div>
+                <div style="color:#f1f5f9;font-size:.78rem">50+ Projects</div>
+                <div style="color:#475569;font-size:.68rem">Delivered</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Visual -->
+        <div class="about-visual rev-l">
+          <div class="about-card">
+            <p style="font-size:.8rem;color:#475569;font-weight:600;letter-spacing:2px;text-transform:uppercase">Tools I
+              Use</p>
+            <div class="tools-grid">
+              <div class="tool-chip"><i class="fab fa-figma" style="color:#f24e1e"></i>Figma</div>
+              <div class="tool-chip"><i class="fas fa-pen-nib" style="color:#ff9a00"></i>Illustrator</div>
+              <div class="tool-chip"><i class="far fa-images" style="color:#31a8ff"></i>Photoshop</div>
+              <div class="tool-chip"><i class="fas fa-film" style="color:#ea77ff"></i>After Effects</div>
+              <div class="tool-chip"><i class="fab fa-canva" style="color:#00c4cc"></i>Canva Pro</div>
+              <div class="tool-chip"><i class="fas fa-vector-square" style="color:#ff6b6b"></i>CorelDRAW</div>
+              <div class="tool-chip"><i class="fas fa-mobile-alt" style="color:#a855f7"></i>InVision</div>
+              <div class="tool-chip"><i class="fas fa-th" style="color:#22d3ee"></i>XD</div>
+              <div class="tool-chip"><i class="fas fa-magic" style="color:#f59e0b"></i>Premiere</div>
+            </div>
+          </div>
+          <div class="exp-badge">
+            <div class="n">3+</div>
+            <div class="l">Years of<br>Experience</div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text rev-r">
+          <div class="tag">About Me</div>
+          <h2 class="section-title">Turning Ideas into <span>Visual Magic</span></h2>
+          <p>I'm Kavin, a passionate UI/UX Designer and Creative Freelancer based in India. I specialise in creating
+            premium visual identities and digital experiences that leave a lasting impression.</p>
+          <p>From designing eye-catching social media posters to crafting investor-ready pitch decks, I bring brands to
+            life with creativity and precision. My work has helped businesses from startups to established brands
+            communicate their story beautifully.</p>
+          <p>I believe great design is not just about aesthetics — it's about solving problems and creating meaningful
+            connections between brands and their audience.</p>
+          <div class="skills">
+            <span class="skill">UI/UX Design</span>
+            <span class="skill">Brand Identity</span>
+            <span class="skill">Poster Design</span>
+            <span class="skill">Pitch Deck</span>
+            <span class="skill">Brochure</span>
+            <span class="skill">Flex Banner</span>
+            <span class="skill">Mobile App UI</span>
+            <span class="skill">Social Media</span>
+            <span class="skill">Typography</span>
+          </div>
+          <div style="display:flex;gap:14px;margin-top:28px;flex-wrap:wrap">
+            <a href="https://wa.me/918220660081" target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i>
+              WhatsApp</a>
+            <a href="mailto:kavinsmbs.in@gmail.com" class="btn btn-email"><i class="fas fa-envelope"></i> Email Me</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     SERVICES
+═══════════════════════════════════════════ -->
+  <section class="section alt" id="services">
+    <div class="container">
+      <div class="rev" style="text-align:center;max-width:580px;margin:0 auto">
+        <div class="tag">What I Do</div>
+        <h2 class="section-title">Services I <span>Offer</span></h2>
+        <p class="section-sub">Premium creative services tailored to elevate your brand and captivate your audience
+          across every medium.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Poster Design -->
+        <div class="svc-card rev" style="transition-delay:.1s">
+          <div class="svc-card-inner">
+            <div class="svc-icon si1"><i class="fas fa-image"></i></div>
+            <h3>Poster Design</h3>
+            <p>Visually stunning posters that stop the scroll. From event announcements to promotional campaigns, every
+              pixel is crafted to impress.</p>
+            <ul class="svc-list">
+              <li>Social Media Posters</li>
+              <li>Event Posters</li>
+              <li>Promotional Campaigns</li>
+              <li>Festival & Seasonal Posters</li>
+            </ul>
+          </div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right" style="font-size:.8rem"></i></div>
+        </div>
+
+        <!-- Pitch Deck -->
+        <div class="svc-card rev" style="transition-delay:.2s">
+          <div class="svc-card-inner">
+            <div class="svc-icon si2"><i class="fas fa-chart-bar"></i></div>
+            <h3>Pitch Deck Design</h3>
+            <p>Compelling investor presentations that tell your story. Clean, data-driven slides that help you raise
+              funding and win clients.</p>
+            <ul class="svc-list">
+              <li>Investor Pitch Decks</li>
+              <li>Business Presentations</li>
+              <li>Startup Decks</li>
+              <li>Sales Presentations</li>
+            </ul>
+          </div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right" style="font-size:.8rem"></i></div>
+        </div>
+
+        <!-- Mobile App UI – wide card -->
+        <div class="svc-card svc-wide rev" style="transition-delay:.3s">
+          <div class="svc-card-inner">
+            <div class="svc-icon si5"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Mobile App UI Design</h3>
+            <p>End-to-end mobile app interfaces that are intuitive, beautiful and user-centric. Designed in Figma with
+              smooth prototypes, developer-ready handoff and compelling UX flows that engage users from the first tap.
+            </p>
+            <ul class="svc-list" style="flex-direction:row;flex-wrap:wrap;gap:10px 24px">
+              <li>iOS & Android UI</li>
+              <li>Wireframing & Prototyping</li>
+              <li>User Flow Design</li>
+              <li>Design System</li>
+              <li>Figma Handoff</li>
+            </ul>
+          </div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right" style="font-size:.8rem"></i></div>
+        </div>
+
+        <!-- Brochure -->
+        <div class="svc-card rev" style="transition-delay:.4s">
+          <div class="svc-card-inner">
+            <div class="svc-icon si3"><i class="fas fa-book-open"></i></div>
+            <h3>Brochure Design</h3>
+            <p>Professional tri-fold and multi-page brochures that communicate your brand value clearly and beautifully
+              for print and digital.</p>
+            <ul class="svc-list">
+              <li>Tri-fold Brochures</li>
+              <li>Company Profiles</li>
+              <li>Product Catalogues</li>
+              <li>Digital Brochures</li>
+            </ul>
+          </div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right" style="font-size:.8rem"></i></div>
+        </div>
+
+        <!-- Flex / Banner -->
+        <div class="svc-card rev" style="transition-delay:.5s">
+          <div class="svc-card-inner">
+            <div class="svc-icon si4"><i class="fas fa-scroll"></i></div>
+            <h3>Flex & Banner Design</h3>
+            <p>Large-format print designs for outdoor advertising. High-resolution banners, standees and hoardings that
+              make your brand impossible to ignore.</p>
+            <ul class="svc-list">
+              <li>Outdoor Hoarding / Flex</li>
+              <li>Pull-up Standees</li>
+              <li>Shop Banners</li>
+              <li>Exhibition Displays</li>
+            </ul>
+          </div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right" style="font-size:.8rem"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     LIGHTBOX MODAL
+═══════════════════════════════════════════ -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <div class="lb-inner" onclick="event.stopPropagation()">
+      <button class="lb-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
+      <button class="lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+      <img id="lbImg" src="" alt="" />
+      <div class="lb-caption">
+        <h4 id="lbTitle"></h4>
+        <p id="lbDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+     PORTFOLIO
+═══════════════════════════════════════════ -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="port-head">
+        <div>
+          <div class="tag">My Work</div>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+        </div>
+        <div class="filters">
+          <button class="filt active" data-filter="all">All</button>
+          <button class="filt" data-filter="poster">Poster</button>
+          <button class="filt" data-filter="flex">Flex / Banner</button>
+          <button class="filt" data-filter="ui">App UI</button>
+          <button class="filt" data-filter="print">Print / Menu</button>
+        </div>
+      </div>
+
+      <div class="port-grid" id="portGrid">
+
+        <!-- 0. Berunda × WICGIC Flex Banner -->
+        <div class="port-item rev" data-cat="flex" data-title="Berunda Marine × WICGIC — Flex Banner"
+          data-desc="Large-format vertical flex design showcasing joint services of Berunda Marine and WICGIC Research Labs across Automotive, Defense, Marine & Aerospace industries"
+          data-img="flex.png">
+          <div class="port-img-wrap">
+            <img src="flex.png" alt="Berunda Flex Banner" loading="lazy"
+              onerror="this.parentElement.innerHTML='&lt;div class=port-fallback style=background:linear-gradient(135deg,#003366,#001a33)&gt;&lt;i class=fas fa-scroll&gt;&lt;/i&gt;&lt;span&gt;Berunda × WICGIC Flex&lt;/span&gt;&lt;/div&gt;'" />
+          </div>
+          <span class="port-badge" style="background:rgba(0,80,160,.9);color:#fff">Flex Banner</span>
+          <div class="port-overlay">
+            <h4>Berunda Marine × WICGIC Flex</h4>
+            <p>Large-format flex · Marine + Engineering · Dual brand</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+        <!-- 1. WICGIC Poster -->
+        <div class="port-item rev" data-cat="poster" data-title="WICGIC Engineering Poster"
+          data-desc="Professional brand poster for Wicgic Engineering Research Labs Pvt Ltd"
+          data-img="wicgic_poster.jpg">
+          <div class="port-img-wrap">
+            <img src="wicgic_poster.jpg" alt="WICGIC Poster" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=port-fallback style=background:linear-gradient(135deg,#e65c00,#1a0a00)><i class=fas fa-image></i><span>WICGIC Poster</span></div>'" />
+          </div>
+          <span class="port-badge" style="background:rgba(230,92,0,.9);color:#fff">Poster</span>
+          <div class="port-overlay">
+            <h4>WICGIC Engineering Poster</h4>
+            <p>Professional brand poster · Research &amp; Testing Labs</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+        <!-- 2. Aadu's Kitchen Banner -->
+        <div class="port-item rev" data-cat="print" data-title="Aadu's Kitchen — Business Card"
+          data-desc="Vibrant business card / banner design for Aadu's Kitchen food delivery brand"
+          data-img="aadhu_banner.jpg">
+          <div class="port-img-wrap">
+            <img src="aadhu_banner.jpg" alt="Aadus Kitchen Banner" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=port-fallback style=background:linear-gradient(135deg,#8b0000,#3d0000)><i class=fas fa-utensils></i><span>Aadu&apos;s Kitchen Banner</span></div>'" />
+          </div>
+          <span class="port-badge" style="background:rgba(185,28,28,.9);color:#fff">Banner</span>
+          <div class="port-overlay">
+            <h4>Aadu's Kitchen — Business Card</h4>
+            <p>Food brand banner · Red theme · Veg &amp; Non-veg</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+        <!-- 3. Aadu's Kitchen Menu -->
+        <div class="port-item rev" data-cat="print" data-title="Aadu's Kitchen — Menu Design"
+          data-desc="Complete menu card design with variety rice, chapati and side dishes for Aadu's Kitchen"
+          data-img="aadhu_menu.jpg">
+          <div class="port-img-wrap">
+            <img src="aadhu_menu.jpg" alt="Aadus Kitchen Menu" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=port-fallback style=background:linear-gradient(135deg,#1c1100,#2d1f00)><i class=fas fa-book-open></i><span>Aadu&apos;s Kitchen Menu</span></div>'" />
+          </div>
+          <span class="port-badge" style="background:rgba(120,80,0,.9);color:#fff">Menu</span>
+          <div class="port-overlay">
+            <h4>Aadu's Kitchen — Menu Card</h4>
+            <p>Full menu design · Rice varieties, Chapati &amp; Side dishes</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+        <!-- 4. Smart Home Desktop UI -->
+        <div class="port-item rev" data-cat="ui" data-title="Smart Home — Desktop App UI"
+          data-desc="12-screen desktop UI design for a Smart Home IoT control dashboard — purple theme"
+          data-img="smarthome_desktop.jpeg">
+          <div class="port-img-wrap">
+            <img src="smarthome_desktop.jpeg" alt="Smart Home Desktop UI" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=port-fallback style=background:linear-gradient(135deg,#4c1d95,#1e1b4b)><i class=fas fa-desktop></i><span>Smart Home Desktop UI</span></div>'" />
+          </div>
+          <span class="port-badge" style="background:rgba(109,40,217,.9);color:#fff">Desktop UI</span>
+          <div class="port-overlay">
+            <h4>Smart Home — Desktop Dashboard</h4>
+            <p>12 screens · IoT control · Purple theme · Figma</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+        <!-- 5. Smart Home Mobile UI -->
+        <div class="port-item port-item-wide rev" data-cat="ui" data-title="Smart Home — Mobile App UI"
+          data-desc="18-screen mobile app UI with Login, Home, Rooms, Devices, Dark Mode, Settings and more"
+          data-img="smarthome_mobile.jpeg">
+          <div class="port-img-wrap">
+            <img src="smarthome_mobile.jpeg" alt="Smart Home Mobile UI" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=port-fallback style=background:linear-gradient(135deg,#6d28d9,#be185d)><i class=fas fa-mobile-alt></i><span>Smart Home Mobile App UI</span></div>'" />
+          </div>
+          <span class="port-badge" style="background:rgba(168,85,247,.9);color:#fff">Mobile UI</span>
+          <div class="port-overlay">
+            <h4>Smart Home — Mobile App UI</h4>
+            <p>18 screens · Login · Rooms · Devices · Dark Mode · Settings</p>
+            <button class="port-view-btn"><i class="fas fa-expand"></i> View Full</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     CLIENTS
+═══════════════════════════════════════════ -->
+  <section class="section alt" id="clients">
+    <div class="container">
+      <div class="rev" style="text-align:center;max-width:540px;margin:0 auto">
+        <div class="tag">Trusted By</div>
+        <h2 class="section-title">Our <span>Clients</span></h2>
+        <p class="section-sub">Proud to have worked with amazing brands across industries — delivering premium creative
+          work every time.</p>
+      </div>
+
+      <!-- Premium clients -->
+      <div class="clients-divider">
+        <div class="cdl"></div>
+        <div class="cdt">⭐ Premium Clients</div>
+        <div class="cdl"></div>
+      </div>
+      <div class="clients-grid rev">
+        <div class="client-card">
+          <span class="premium-badge">Premium</span>
+          <div class="client-logo" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">W</div>
+          <h4>Wicgic</h4>
+          <p>Brand Identity & Social Media</p>
+        </div>
+        <div class="client-card">
+          <span class="premium-badge">Premium</span>
+          <div class="client-logo" style="background:linear-gradient(135deg,#005fa3,#003366)">B</div>
+          <h4>Berunda Marine</h4>
+          <p>Flex Banner · Marine & Engineering</p>
+        </div>
+        <div class="client-card">
+          <span class="premium-badge">Premium</span>
+          <div class="client-logo" style="background:linear-gradient(135deg,#22c55e,#15803d)">B</div>
+          <h4>Banyan</h4>
+          <p>Company Brochure & Print</p>
+        </div>
+        <div class="client-card">
+          <span class="premium-badge">Premium</span>
+          <div class="client-logo" style="background:linear-gradient(135deg,#f59e0b,#d97706)">A</div>
+          <h4>Aadu's Kitchen</h4>
+          <p>App UI & Poster Design</p>
+        </div>
+      </div>
+
+      <!-- Middle clients -->
+      <div class="clients-divider">
+        <div class="cdl"></div>
+        <div class="cdt">🤝 Growing Partners</div>
+        <div class="cdl"></div>
+      </div>
+      <div class="clients-grid clients-grid-mid rev">
+        <div class="client-card">
+          <div class="client-logo" style="background:linear-gradient(135deg,#ec4899,#be185d)">A</div>
+          <h4>AMS Transport</h4>
+          <p>Flex Banner & Brochure</p>
+        </div>
+        <div class="client-card">
+          <div class="client-logo" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">M</div>
+          <h4>MSM</h4>
+          <p>Poster & Social Media Design</p>
+        </div>
+        <div class="client-card">
+          <div class="client-logo" style="background:linear-gradient(135deg,#14b8a6,#0f766e)">S</div>
+          <h4>SMBS</h4>
+          <p>Brand Identity & Print Media</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     STATS
+═══════════════════════════════════════════ -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card rev" style="transition-delay:.1s">
+          <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="stat-num" data-count="50">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card rev" style="transition-delay:.2s">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-num" data-count="7">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card rev" style="transition-delay:.3s">
+          <div class="stat-icon"><i class="fas fa-star"></i></div>
+          <div class="stat-num" data-count="4">0</div>
+          <div class="stat-label">Premium Brands</div>
+        </div>
+        <div class="stat-card rev" style="transition-delay:.4s">
+          <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-num" data-count="3">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════ -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <div class="rev" style="text-align:center;max-width:540px;margin:0 auto;margin-bottom:56px">
+        <div class="tag">Get In Touch</div>
+        <h2 class="section-title">Let's Work <span>Together</span></h2>
+        <p class="section-sub">Have a project in mind? Let's create something amazing together. Reach out and let's
+          talk!</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-cards rev-l">
+          <a href="https://wa.me/918220660081" target="_blank" class="cc">
+            <div class="cc-icon" style="background:linear-gradient(135deg,#25d366,#128c7e);color:#fff">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="cc-text">
+              <h4>WhatsApp Me</h4>
+              <p>+91 82206 60081</p>
+            </div>
+            <i class="fas fa-arrow-right" style="margin-left:auto;color:#475569;font-size:.8rem"></i>
+          </a>
+          <a href="mailto:kavinsmbs.in@gmail.com" class="cc">
+            <div class="cc-icon" style="background:linear-gradient(135deg,#ea4335,#c5221f);color:#fff">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="cc-text">
+              <h4>Email Me</h4>
+              <p>kavinsmbs.in@gmail.com</p>
+            </div>
+            <i class="fas fa-arrow-right" style="margin-left:auto;color:#475569;font-size:.8rem"></i>
+          </a>
+          <div class="cc" style="cursor:default">
+            <div class="cc-icon" style="background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="cc-text">
+              <h4>Based In</h4>
+              <p>Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="cc" style="cursor:default">
+            <div class="cc-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706);color:#fff">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="cc-text">
+              <h4>Availability</h4>
+              <p>Mon–Sat · 9 AM – 9 PM IST</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form rev-r">
+          <h3>Send a Message</h3>
+          <div class="fg-row">
+            <div class="fg">
+              <label>Your Name</label>
+              <input type="text" class="fi" id="cfName" placeholder="John Doe" />
+            </div>
+            <div class="fg">
+              <label>Phone / WhatsApp</label>
+              <input type="text" class="fi" id="cfPhone" placeholder="+91 00000 00000" />
+            </div>
+          </div>
+          <div class="fg">
+            <label>Email Address</label>
+            <input type="email" class="fi" id="cfEmail" placeholder="you@example.com" />
+          </div>
+          <div class="fg">
+            <label>Service Required</label>
+            <select class="fi" id="cfService">
+              <option value="">— Select a Service —</option>
+              <option>Poster Design</option>
+              <option>Pitch Deck Design</option>
+              <option>Brochure Design</option>
+              <option>Flex / Banner Design</option>
+              <option>Mobile App UI Design</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Your Message</label>
+            <textarea class="fi" id="cfMsg" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button class="btn btn-p" style="width:100%;justify-content:center;padding:14px" onclick="sendMsg()">
+            <i class="fas fa-paper-plane"></i> Send via WhatsApp
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          © 2024 <span>Kavin.</span> — UI/UX Designer & Creative Freelancer
+        </div>
+        <div class="socials">
+          <a href="https://wa.me/918220660081" target="_blank" class="soc" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="mailto:kavinsmbs.in@gmail.com" class="soc" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="#" class="soc" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc" title="Behance"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
